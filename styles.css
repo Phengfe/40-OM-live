@@ -1,0 +1,29 @@
+/* เพิ่มสไตล์สำหรับ modal ที่ซ่อนอยู่ */
+.modal-hidden {
+  display: none;
+}
+
+.stock-warning-icon {
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 0.5rem;
+    color: #f59e0b; /* Tailwind amber-500 */
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
+/* Animation for deleting stock items */
+@keyframes fade-out-up {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+}
+
+tr.deleting {
+  animation: fade-out-up 0.5s ease-out forwards;
+}
